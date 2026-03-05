@@ -1,0 +1,551 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Incubalab — Portafolio de Emprendimientos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
+  <script src="script.js" defer></script>
+<link type="text/css" rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <button id="btn-download" class="btn-download" aria-label="Descargar como PDF">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+      <polyline points="7 10 12 15 17 10"/>
+      <line x1="12" y1="15" x2="12" y2="3"/>
+    </svg>
+    Descargar como PDF
+  </button>
+
+  <div id="document-content">
+
+    <!-- Encabezado del documento -->
+    <header class="doc-header">
+      <div class="doc-header__badge">Incubalab</div>
+      <h1 class="doc-header__title">Portafolio de Emprendimientos</h1>
+      <p class="doc-header__subtitle">Perfiles de startups en proceso de incubación — Cohorte 2025–2026</p>
+      <div class="doc-header__meta">
+        <span>6 Proyectos</span>
+        <span class="separator">·</span>
+        <span>Bogotá, Colombia</span>
+        <span class="separator">·</span>
+        <span>Universidad El Bosque</span>
+      </div>
+    </header>
+
+    <!-- Startup 1: INSULINAPRO -->
+    <section class="startup-card" id="insulinapro">
+      <div class="startup-card__header">
+        <div class="startup-card__number">01</div>
+        <div class="startup-card__title-group">
+          <h2 class="startup-card__name">InsulinaPro</h2>
+          <span class="startup-card__sector tag tag--health">Salud Digital</span>
+        </div>
+        <div class="startup-card__revenue">
+          <span class="revenue-label">Ingresos mensuales</span>
+          <span class="revenue-value">$10.000.000 COP</span>
+        </div>
+      </div>
+
+      <div class="startup-card__body">
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-label">Representante</span>
+            <span class="info-value">Ligia Patricia Laverde Jiménez</span>
+            <span class="info-sub">Médica Internista · Clínica Santa Fe</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Contacto</span>
+            <span class="info-value">ligiapatricia894@gmail.com</span>
+            <span class="info-sub">321 491 5301</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Ciudad</span>
+            <span class="info-value">Bogotá</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Tiempo en mercado</span>
+            <span class="info-value">2 meses</span>
+            <span class="info-sub">2 años en desarrollo</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Equipo</span>
+            <span class="info-value">3 personas</span>
+            <span class="info-sub">Ligia + 2 estudiantes Uniandes</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Sitio web</span>
+            <span class="info-value"><a href="http://www.insulinapro.com" target="_blank">www.insulinapro.com</a></span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Vínculo UEB</span>
+            <span class="info-value">Comunidad universitaria</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Disponibilidad jueves</span>
+            <span class="info-value"><span class="badge badge--yes">Sí</span></span>
+          </div>
+        </div>
+
+        <div class="startup-card__details">
+          <div class="detail-block">
+            <h3 class="detail-title">Estado de desarrollo</h3>
+            <p>Versión web disponible, en fase piloto con Fundación Santa Fe con <strong>500 glucometrías realizadas</strong>. Propiedad 100% de Ligia Patricia.</p>
+          </div>
+          <div class="detail-block">
+            <h3 class="detail-title">Problemática</h3>
+            <p>La diabetes representa el <strong>40% del costo hospitalario</strong> en salud. El 30% de diabéticos requieren hospitalización. El cálculo manual de insulina genera ineficiencias y desperdicio de tiempo.</p>
+          </div>
+          <div class="detail-block">
+            <h3 class="detail-title">Producto / Servicio</h3>
+            <p>Herramienta digital web/móvil para optimizar el ajuste de insulina en pacientes hospitalizados, con recomendaciones automatizadas basadas en protocolos basal-bolo.</p>
+          </div>
+          <div class="detail-columns">
+            <div class="detail-block">
+              <h3 class="detail-title">Propuesta de valor</h3>
+              <p>Apoyo digital para decisiones clínicas similar a soluciones europeas. Reduce variabilidad, errores y carga cognitiva médica.</p>
+            </div>
+            <div class="detail-block">
+              <h3 class="detail-title">Modelo de negocio</h3>
+              <p>En definición: membresía + alianzas con hospitales públicos y privados.</p>
+            </div>
+          </div>
+          <div class="detail-block goal-block">
+            <h3 class="detail-title">🎯 Objetivo en Incubalab</h3>
+            <p>Validar propuesta de valor + asesoría en modelo de negocio y comercialización.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Startup 2: SIRR -->
+    <section class="startup-card" id="sirr">
+      <div class="startup-card__header">
+        <div class="startup-card__number">02</div>
+        <div class="startup-card__title-group">
+          <h2 class="startup-card__name">SIRR</h2>
+          <span class="startup-card__sector tag tag--medtech">MedTech · Simulación</span>
+        </div>
+        <div class="startup-card__revenue">
+          <span class="revenue-label">Ingresos mensuales</span>
+          <span class="revenue-value revenue-value--na">No especificado</span>
+        </div>
+      </div>
+
+      <div class="startup-card__body">
+        <p class="startup-card__full-name">Simulador Interactivo Reemplazo Rodilla</p>
+
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-label">Representante</span>
+            <span class="info-value">Juan David Cocaro Valdez</span>
+            <span class="info-sub">Egresado Diseño Industrial · U. El Bosque</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Contacto</span>
+            <span class="info-value">juancocaro21@gmail.com</span>
+            <span class="info-sub">301 548 6115</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Ciudad</span>
+            <span class="info-value">Bogotá D.C.</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Tiempo en mercado</span>
+            <span class="info-value">6 meses</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Equipo</span>
+            <span class="info-value">2 personas</span>
+            <span class="info-sub">Juan David + Andrés</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Portafolio</span>
+            <span class="info-value"><a href="https://www.behance.net/gallery/243552119/SIRR" target="_blank">Behance — SIRR</a></span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Vínculo UEB</span>
+            <span class="info-value">Comunidad universitaria</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Disponibilidad jueves</span>
+            <span class="info-value"><span class="badge badge--yes">Sí</span></span>
+          </div>
+        </div>
+
+        <div class="startup-card__details">
+          <div class="detail-block">
+            <h3 class="detail-title">Estado de desarrollo</h3>
+            <p>Varias fases completadas. Tesis de grado 2024 con <strong>reconocimiento académico</strong>. Propiedad intelectual 100% de Juan David. Lanzamiento estimado: <strong>1 año</strong>.</p>
+          </div>
+          <div class="detail-block">
+            <h3 class="detail-title">Problemática</h3>
+            <p>Los simuladores quirúrgicos no realistas generan una brecha crítica en el entrenamiento médico.</p>
+          </div>
+          <div class="detail-columns">
+            <div class="detail-block">
+              <h3 class="detail-title">Producto / Servicio</h3>
+              <p>Simulador interactivo realista para reemplazo de prótesis de rodilla total con alta fidelidad sensorial.</p>
+            </div>
+            <div class="detail-block">
+              <h3 class="detail-title">Contexto de mercado</h3>
+              <p>Sin competidores locales. Competidores internacionales dependen de alta tecnología y altos costos.</p>
+            </div>
+          </div>
+          <div class="detail-block">
+            <h3 class="detail-title">Propuesta de valor</h3>
+            <p>Componentes anatómicos de alta fidelidad con cadena de diseño y producción <strong>100% en Colombia</strong>, frente a productos extranjeros costosos.</p>
+          </div>
+          <div class="detail-block goal-block">
+            <h3 class="detail-title">🎯 Objetivo en Incubalab</h3>
+            <p>Preparar para levantamiento de inversión.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Startup 3: REINTEGRA 360 -->
+    <section class="startup-card" id="reintegra">
+      <div class="startup-card__header">
+        <div class="startup-card__number">03</div>
+        <div class="startup-card__title-group">
+          <h2 class="startup-card__name">Reintegra 360</h2>
+          <span class="startup-card__sector tag tag--sst">SST · Consultoría</span>
+        </div>
+        <div class="startup-card__revenue">
+          <span class="revenue-label">Ingresos mensuales</span>
+          <span class="revenue-value">$24.000.000 COP</span>
+        </div>
+      </div>
+
+      <div class="startup-card__body">
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-label">Representante</span>
+            <span class="info-value">Viviana Yadira Orjuela Peña</span>
+            <span class="info-sub">Profesional SST · 9 años de experiencia</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Contacto</span>
+            <span class="info-value">vorjuelay@gmail.com</span>
+            <span class="info-sub">305 317 6147</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Ciudad</span>
+            <span class="info-value">Bogotá</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Tiempo en mercado</span>
+            <span class="info-value">6 meses</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Equipo</span>
+            <span class="info-value">Individual</span>
+            <span class="info-sub">Viviana 100% dedicada</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Canal de ventas</span>
+            <span class="info-value">Voz a voz</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Vínculo UEB</span>
+            <span class="info-value">Externo</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Disponibilidad jueves</span>
+            <span class="info-value"><span class="badge badge--yes">Sí</span></span>
+          </div>
+        </div>
+
+        <div class="startup-card__details">
+          <div class="detail-block">
+            <h3 class="detail-title">Estado de desarrollo</h3>
+            <p>6 meses en desarrollo. Acompañamientos y capacitaciones realizados. Sin ventas formales cerradas aún. Liderazgo 100% Viviana.</p>
+          </div>
+          <div class="detail-block">
+            <h3 class="detail-title">Problemática</h3>
+            <p>Vacíos empresariales en la reintegración laboral post-accidente de trabajo, afectando tanto a trabajadores como a empresas.</p>
+          </div>
+          <div class="detail-columns">
+            <div class="detail-block">
+              <h3 class="detail-title">Producto / Servicio</h3>
+              <p>Asesoría y acompañamiento en reintegración laboral consciente, digna y adaptativa.</p>
+            </div>
+            <div class="detail-block">
+              <h3 class="detail-title">Clientes objetivo</h3>
+              <p>Empresas de industria, transporte y construcción + ARLs con altos índices de accidentalidad.</p>
+            </div>
+          </div>
+          <div class="detail-block goal-block">
+            <h3 class="detail-title">🎯 Objetivo en Incubalab</h3>
+            <p>Acceder a redes y aliados estratégicos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Startup 4: PIA -->
+    <section class="startup-card" id="pia">
+      <div class="startup-card__header">
+        <div class="startup-card__number">04</div>
+        <div class="startup-card__title-group">
+          <h2 class="startup-card__name">PIA</h2>
+          <span class="startup-card__sector tag tag--ai">IA · Salud Laboral</span>
+        </div>
+        <div class="startup-card__revenue">
+          <span class="revenue-label">Proyección año 1</span>
+          <span class="revenue-value">$15M – $40M COP</span>
+        </div>
+      </div>
+
+      <div class="startup-card__body">
+        <p class="startup-card__full-name">Plataforma de Inteligencia Predictiva Aplicada</p>
+
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-label">Representante</span>
+            <span class="info-value">Andrés Felipe Camacho Gómez</span>
+            <span class="info-sub">Egresado U. El Bosque · Magíster Salud Pública</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Contacto</span>
+            <span class="info-value">felipecamachomedlaboral@gmail.com</span>
+            <span class="info-sub">304 521 6843</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Ciudad</span>
+            <span class="info-value">Bogotá</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Tiempo en mercado</span>
+            <span class="info-value">Fase pre-operativa</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Equipo</span>
+            <span class="info-value">Individual</span>
+            <span class="info-sub">Andrés 100% dedicado</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Sitio web</span>
+            <span class="info-value">En construcción</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Vínculo UEB</span>
+            <span class="info-value">Comunidad universitaria</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Disponibilidad jueves</span>
+            <span class="info-value"><span class="badge badge--yes">Sí</span></span>
+          </div>
+        </div>
+
+        <div class="startup-card__details">
+          <div class="detail-block">
+            <h3 class="detail-title">Estado de desarrollo</h3>
+            <p>Modelo Canvas listo, prestación de servicio definida y <strong>pruebas metodológicas validadas científicamente</strong>. Prototipo tecnológico pendiente.</p>
+          </div>
+          <div class="detail-block">
+            <h3 class="detail-title">Problemática</h3>
+            <p>Gestión reactiva de riesgos psicosociales laborales mediante encuestas e intervenciones tardías que no previenen los problemas.</p>
+          </div>
+          <div class="detail-columns">
+            <div class="detail-block">
+              <h3 class="detail-title">Producto / Servicio</h3>
+              <p>Plataforma predictiva que anticipa riesgos físicos y mentales, estratifica población y orienta intervenciones.</p>
+            </div>
+            <div class="detail-block">
+              <h3 class="detail-title">Propuesta de valor</h3>
+              <p>Herramienta proactiva con respaldo científico para salud laboral. Modelo B2B para todas las empresas.</p>
+            </div>
+          </div>
+          <div class="detail-block goal-block">
+            <h3 class="detail-title">🎯 Objetivo en Incubalab</h3>
+            <p>Preparar para levantamiento de inversión.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Startup 5: VITALYS -->
+    <section class="startup-card" id="vitalys">
+      <div class="startup-card__header">
+        <div class="startup-card__number">05</div>
+        <div class="startup-card__title-group">
+          <h2 class="startup-card__name">Vitalys</h2>
+          <span class="startup-card__sector tag tag--health">Salud · B2C</span>
+        </div>
+        <div class="startup-card__revenue">
+          <span class="revenue-label">Proy. ingreso temprano</span>
+          <span class="revenue-value">$500K – $1M COP</span>
+        </div>
+      </div>
+
+      <div class="startup-card__body">
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-label">Representante</span>
+            <span class="info-value">Erika Cristina Barragán Vilar</span>
+            <span class="info-sub">Adm. Mercadeo · Maestría Gerencia Proyectos UEB (en curso)</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Contacto</span>
+            <span class="info-value">barragan.erika@gmail.com</span>
+            <span class="info-sub">318 370 6626</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Ciudad</span>
+            <span class="info-value">Chía, Cundinamarca</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Tiempo en mercado</span>
+            <span class="info-value">7 meses</span>
+            <span class="info-sub">Fase piloto / conceptualización</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Equipo</span>
+            <span class="info-value">2 personas</span>
+            <span class="info-sub">Erika (100%) + Carlos Arturo</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Lanzamiento</span>
+            <span class="info-value">Estimado 2026</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Vínculo UEB</span>
+            <span class="info-value">Comunidad universitaria</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Disponibilidad jueves</span>
+            <span class="info-value"><span class="badge badge--yes">Sí</span></span>
+          </div>
+        </div>
+
+        <div class="startup-card__details">
+          <div class="detail-block">
+            <h3 class="detail-title">Estado de desarrollo</h3>
+            <p>Próxima a validación; lanzamiento estimado en 2026. Surgió de una <strong>experiencia personal</strong> de la fundadora.</p>
+          </div>
+          <div class="detail-block">
+            <h3 class="detail-title">Problemática</h3>
+            <p>Ciclo problemático en el consumo de medicamentos de adultos mayores y sus cuidadores, generando estrés y errores en la gestión.</p>
+          </div>
+          <div class="detail-columns">
+            <div class="detail-block">
+              <h3 class="detail-title">Producto / Servicio</h3>
+              <p>Plataforma de suscripción para pacientes crónicos que integra turnos médicos, enfermería y gestión de medicamentos.</p>
+            </div>
+            <div class="detail-block">
+              <h3 class="detail-title">Propuesta de valor</h3>
+              <p>Dirigida a cuidadores B2C; integra logística en tranquilidad para el manejo de pacientes crónicos.</p>
+            </div>
+          </div>
+          <div class="detail-block goal-block">
+            <h3 class="detail-title">🎯 Objetivo en Incubalab</h3>
+            <p>Diseñar y redefinir el modelo de negocio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Startup 6: CLINIWISE -->
+    <section class="startup-card" id="cliniwise">
+      <div class="startup-card__header">
+        <div class="startup-card__number">06</div>
+        <div class="startup-card__title-group">
+          <h2 class="startup-card__name">CliniWise</h2>
+          <span class="startup-card__sector tag tag--saas">SaaS · HealthTech</span>
+        </div>
+        <div class="startup-card__revenue">
+          <span class="revenue-label">Ingresos mensuales</span>
+          <span class="revenue-value">$35.000.000 COP</span>
+        </div>
+      </div>
+
+      <div class="startup-card__body">
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-label">Representante</span>
+            <span class="info-value">Camilo Rojas Prieto</span>
+            <span class="info-sub">Profesional Dental · Dagazian Technologies</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Contacto</span>
+            <span class="info-value">dagazbrands@gmail.com</span>
+            <span class="info-sub">319 226 3706</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Ciudad</span>
+            <span class="info-value">Chía</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Tiempo en mercado</span>
+            <span class="info-value">6 meses</span>
+            <span class="info-sub">Producto listo sept. 2025</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Equipo</span>
+            <span class="info-value">5 personas</span>
+            <span class="info-sub">Modalidad teletrabajo</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Sitio web</span>
+            <span class="info-value"><a href="https://cliniwise.dagazian.tech" target="_blank">cliniwise.dagazian.tech</a></span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Vínculo UEB</span>
+            <span class="info-value">Externo</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Disponibilidad jueves</span>
+            <span class="info-value"><span class="badge badge--yes">Sí</span></span>
+          </div>
+        </div>
+
+        <div class="startup-card__details">
+          <div class="detail-block">
+            <h3 class="detail-title">Estado de desarrollo</h3>
+            <p>Producto listo desde septiembre 2025, actualmente en ingreso al mercado. Ha <strong>participado en aceleradoras previas</strong>.</p>
+          </div>
+          <div class="detail-block">
+            <h3 class="detail-title">Problemática</h3>
+            <p>Falta de soluciones digitales para optimizar procesos en el sector salud, identificada desde la experiencia de Dagazian Technologies.</p>
+          </div>
+          <div class="detail-block">
+            <h3 class="detail-title">Producto / Servicio</h3>
+            <p>Plataforma en la nube para gestionar pacientes, citas, exámenes y servicios domiciliarios con inteligencia artificial.</p>
+          </div>
+          <div class="detail-columns">
+            <div class="detail-block">
+              <h3 class="detail-title">Propuesta de valor</h3>
+              <p>Conecta instituciones, pacientes y médicos; gestión integral del ciclo de atención (B2C 70% / B2B 30%).</p>
+            </div>
+            <div class="detail-block">
+              <h3 class="detail-title">Clientes objetivo</h3>
+              <p>Pacientes, instituciones de salud y personal médico.</p>
+            </div>
+          </div>
+          <div class="detail-block goal-block">
+            <h3 class="detail-title">🎯 Objetivo en Incubalab</h3>
+            <p>Preparar para levantamiento de inversión.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pie de página del documento -->
+    <footer class="doc-footer">
+      <p>Documento generado para uso interno de Incubalab · Universidad El Bosque · 2025–2026</p>
+    </footer>
+
+  </div><!-- /#document-content -->
+
+<script type="text/javascript" src="js/script.js"></script>
+</body>
+</html>
